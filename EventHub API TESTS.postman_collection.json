@@ -1,0 +1,183 @@
+{
+  "info": {
+    "_postman_id": "91200889-7580-4861-b41a-728f463d76b2",
+    "name": "EventHub API TESTS",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60962645",
+    "_collection_link": "https://go.postman.co/collection/60962645-91200889-7580-4861-b41a-728f463d76b2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "post create event",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "students",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "lynn042961",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n \"title\": \"Python Programming\",\r\n \"description\": \"Learn Python Basics\",\r\n \"price\": \"40.00\",\r\n \"max_capacity\": 10,\r\n \"is_active\": true,\r\n \"category\": 1,\r\n \"organizer\": 1,\r\n \"attendees\": []\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/events/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "events",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get all events",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/events/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "events",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT UPDATE EVENT",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "students",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "lynn042961",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\r\n  \"title\": \"Django Web Development Updated\",\r\n\r\n  \"description\": \"Updated event description\",\r\n\r\n  \"price\": \"35.00\",\r\n\r\n  \"max_capacity\": 20,\r\n\r\n  \"category\": 1,\r\n\r\n  \"organizer\": 1,\r\n\r\n  \"is_active\": true\r\n\r\n}\r\n ",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/events/1/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "events",
+            "1",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "patch update event",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete event",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "students",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "lynn042961",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/events/5/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "events",
+            "5",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
